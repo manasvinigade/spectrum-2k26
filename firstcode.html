@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Traffic Signal</title>
+
+    <style>
+        body{
+            margin:0;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            height:100vh;
+            background-color:#f2f2f2;
+            font-family:Arial, sans-serif;
+        }
+
+        .container{
+            display:flex;
+            align-items:center;
+            gap: 100px;
+        }
+
+        .signal{
+            width:120px;
+            height:300px;
+            border:3px solid black;
+            border-radius:20px;
+            background:white;
+
+            display:flex;
+            flex-direction:column;
+            justify-content:space-evenly;
+            align-items:center;
+        }
+
+        .light{
+            width:80px;
+            height:80px;
+            border-radius:50%;
+            border:2px solid black;
+        }
+
+        .green{
+            background:green;
+        }
+
+        .yellow{
+            background:gold;
+        }
+
+        .red{
+            background:red;
+        }
+
+        h1{
+            font: size 90px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="signal">
+        <div class="light green"></div>
+        <div class="light yellow"></div>
+        <div class="light red"></div>
+    </div>
+
+    
+
+</div>
+
+</body>
+</html>
